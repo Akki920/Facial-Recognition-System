@@ -216,3 +216,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#models
+*.onnx
+*.pth
+*.pkl
+*.pt
+
+#images and videos
+*.jpg
+*.png
+*.jpeg
+*.JPG
+*.mp4
+
+#configurations
+.vscode
+.agent
+.env.local
+.venv
+
+# debug
+*debug*
